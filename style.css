@@ -1,0 +1,72 @@
+.container {
+    position: relative;
+}
+.uno {
+    position: absolute;
+}
+
+.dos {
+    opacity: 0;
+    position: relative;
+    filter: brightness(0);
+    /* animation-name: change;
+    animation-duration: 5s;
+    animation-fill-mode: forwards; */
+}
+
+.anim-dos {
+    animation-name: change;
+    animation-duration: 5s;
+    animation-fill-mode: forwards;
+}
+
+@keyframes change {
+    0%{
+        opacity: 0;
+    }
+    50%{
+        opacity: 1;
+    }
+    100%{
+        opacity: 1;
+    }
+}
+
+.tres {
+    position: absolute;
+    left: 0;
+    top: 0;
+    opacity: 0;
+    /* animation-name: mostrar;
+    animation-duration: 5s;
+    animation-fill-mode: forwards; */
+}
+
+.anim-tres{
+    animation-name: mostrar;
+    animation-duration: 5s;
+    animation-fill-mode: forwards;
+}
+
+@keyframes mostrar {
+    0%{
+        opacity: 0;
+    }
+    50%{
+        opacity: 0;
+    }
+    100%{
+        opacity: 1;
+    }
+}
+
+
+/* .hola {
+    border: 1px solid red;
+    width: 100px;
+    top: 1000px;
+    position: absolute;
+} */
+ .test1.test2{
+    background-color: aqua;
+ }
